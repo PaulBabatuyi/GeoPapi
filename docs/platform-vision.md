@@ -4,164 +4,59 @@
 
 GeoPapi should grow beyond a conventional borehole company website into a useful earth and geospatial information platform. Groundwater is the first domain because it connects the information opportunity to a practical commercial service.
 
-The platform should serve more than one audience:
-- Homeowners, landlords and property developers.
-- Farmers, schools, estates and commercial facilities.
-- Borehole contractors, geophysicists and pump professionals.
-- Hydrogeologists, environmental consultants and researchers.
-- Students and people learning about geology, groundwater and geospatial information.
-- Organisations that need location context and reliable data.
+Audiences include homeowners, landlords, developers, farmers, schools, estates, commercial facilities, borehole contractors, geophysicists, pump professionals, hydrogeologists, environmental consultants, researchers, students and organisations that need location intelligence.
 
-The product must not attempt to serve every audience with equal depth on day one. The initial release should focus on a few clear tasks and expand from evidence of demand.
+Do not try to serve every audience equally on day one. Focus the first release on a few useful tasks and expand based on demand and evidence.
 
 ## 2. Proposed product areas
 
 ### A. Groundwater and Earth Explorer
-
-A location-oriented experience for exploring available information about a selected place.
-
-Potential capabilities:
-- Search by state, LGA, town or map location.
-- View available geology, terrain, rainfall, soil and other relevant layers.
-- View groundwater observations only where credible data exists.
-- Open source details, dates, coverage, resolution and limitations.
-- Compare regional context without implying plot-level certainty.
-- Link from map features to plain-language explanations and research.
+Location search by state, LGA, town or map; documented geology, terrain, rainfall and soil layers; groundwater observations only where credible records exist; source details, dates, coverage, resolution and limitations; regional comparison without implying plot-level certainty.
 
 ### B. Groundwater knowledge assistant
-
-A source-grounded assistant that helps users understand:
-- Basic groundwater and aquifer concepts.
-- Geological and hydrogeological terms.
-- What geophysical surveys do and do not establish.
-- What information to gather before a borehole project.
-- How to interpret published research and available maps.
-- What questions to ask a contractor.
-- What water-quality tests are relevant to discuss with a qualified laboratory.
-
-The assistant must:
-- Cite or identify the sources behind factual answers.
-- Say when information is unavailable or uncertain.
-- Never invent exact borehole depth, yield or success probability.
-- Never certify water as safe to drink from a map or an unsupported interpretation.
-- Distinguish educational information from professional field advice.
-- Avoid exposing private customer addresses or personal information.
+A source-grounded assistant for groundwater concepts, geology, survey methods, project preparation, research interpretation and questions to ask professionals. It must cite sources, disclose uncertainty, never invent exact depth/yield/success probability and never certify water safety from a map.
 
 ### C. Borehole project planner
-
-A guided tool to help a customer prepare for a borehole project.
-
-Potential inputs:
-- State, LGA and general location.
-- Intended use: household, farm, school, estate or commercial.
-- Existing borehole status, if any.
-- Site access and known constraints.
-- Whether a survey has been conducted.
-- Water-use needs and relevant context.
-
-Potential output:
-- A preparation checklist.
-- Questions to ask a surveyor or driller.
-- Documents and site details to gather.
-- A summary the customer can share with a professional.
-- A request for a qualified provider to contact the customer.
-
-The planner should not pretend to calculate a guaranteed drilling depth or success outcome.
+Collect general location, intended use, water needs, site access, existing borehole status and survey status. Produce a checklist, questions for professionals and a shareable summary. Do not claim to calculate guaranteed depth or success.
 
 ### D. Research library
-
-A curated collection of:
-- Government and agency publications.
-- Geological and hydrogeological maps where permitted.
-- Peer-reviewed and credible research.
-- Groundwater and water-quality explainers.
-- Regional summaries with source citations.
-- Data documentation and methodology notes.
-
-The value should come from useful synthesis, transparent sourcing and regional relevance—not simply copying documents.
+Curated agency publications, geological/hydrogeological maps where permitted, peer-reviewed papers, theses, explainers, regional summaries and methodology notes. Value comes from useful synthesis, not copying documents.
 
 ### E. Borehole services and professional network
-
-A service discovery and enquiry area for:
-- Geophysical survey.
-- Borehole drilling.
-- Borehole rehabilitation.
-- Pump installation and repair.
-- Water-quality testing.
-- Other relevant groundwater services.
-
-Potential later capabilities:
-- Provider profiles and coverage areas.
-- Evidence of qualifications and work history.
-- Customer enquiry routing.
-- Quote comparison and project status.
-- Verified project reviews or records.
-
-Provider verification must be meaningful. Paid placement should never be confused with technical verification.
+Discovery/enquiries for geophysical survey, drilling, rehabilitation, pump installation/repair and water-quality testing. Later features may include provider profiles, coverage, verification, lead routing, quotes and project status. Paid placement must not be confused with technical verification.
 
 ### F. Borehole and groundwater data observatory
+Long-term structured records of borehole locations at privacy-safe precision, drilling logs, measured water levels, pumping tests, lab results, dates, methods, sources and verification status. Protect private property details and exact customer locations.
 
-A longer-term structured dataset of verified and contributed information, potentially including:
-- Borehole locations at an appropriately privacy-safe level.
-- Drilling logs and completion details.
-- Reported or measured water levels.
-- Pumping-test observations.
-- Laboratory water-quality results.
-- Date, method, source and verification status.
+## 3. Research and data are core product infrastructure
 
-Sensitive exact locations, property details and customer data must be protected. Public records should be aggregated or generalised when necessary.
+GeoPapi's differentiator should be the ability to gather, evaluate, organise and explain Nigerian groundwater evidence—not simply put generic map layers behind a chat interface.
 
-## 3. Initial data layers to investigate
+The Nigeria Groundwater Research and Data Acquisition Programme will catalogue Nigerian papers, theses, agency reports, maps and datasets; prioritise Ogun/Southwest before nationwide expansion; use African/international sources for context; extract structured observations with page/table/figure references; record licences, methods, units, dates, CRS, coverage and limitations; distinguish individual measurements from averages, interpretations and modelled maps; and produce research summaries, data-gap reports, map-ready layers and reviewed knowledge sources.
 
-Potential early map context:
+See [Nigeria Groundwater Research and Data Acquisition Programme](nigeria-groundwater-research-programme.md).
+
+## 4. Initial data layers to investigate
+
 - Base map and settlements.
 - Geological mapping where available and legally reusable.
 - Elevation, terrain and slope.
 - Rainfall history and patterns.
-- Soil properties, with clear caveats.
+- Soil properties, with caveats.
 - Drainage and hydrological context.
-- Groundwater records only where credible records can be obtained.
+- Groundwater records only where credible data can be obtained.
 
-Potential data sources to investigate include:
-- Nigeria Geological Survey Agency (NGSA) and its GeoData Centre.
-- Published hydrogeological and geological studies for Nigerian locations.
-- SoilGrids / ISRIC for soil-property context.
-- Copernicus DEM for elevation and terrain.
-- CHIRPS for rainfall history.
-- OpenStreetMap for roads, settlements and geographic context, respecting its attribution and database licence.
-- Local borehole logs, water-level measurements and laboratory reports collected with permission.
+Candidate sources include NGSA, NIHSA, Nigerian university research, Africa Groundwater Atlas, SoilGrids/ISRIC, Copernicus DEM, CHIRPS and OpenStreetMap. These are candidates for investigation, not a claim that all data is free, complete or redistributable. Check access, licence, coverage and quality.
 
-These sources are candidates for investigation, not a statement that every dataset is free, complete, current or suitable for every use. Check licences, access terms, coverage and data quality before publishing or redistributing anything.
+## 5. Geography
 
-## 4. Initial regional research focus
+Ogun State is the first operational focus, with Abeokuta a practical starting point. Expand across Ogun, Oyo, Osun, Ondo, Ekiti and Lagos as evidence and qualified provider coverage justify it. The platform and research catalogue should support nationwide coverage, but do not publish empty location pages.
 
-Ogun State is the first operational focus. Abeokuta is a practical starting point for research and local partner discovery.
+## 6. Website information architecture
 
-The platform can later build regional coverage for the six Southwest states:
-- Ogun
-- Oyo
-- Osun
-- Ondo
-- Ekiti
-- Lagos
+Potential sections: Home, Explore, Groundwater, Data and Maps, Research, Tools, Services, Professionals, About and Contact/Request an assessment.
 
-Abeokuta and Ibadan have been identified as useful initial research targets because published hydrogeological work exists for these areas. The specific studies, dates, data quality and reuse permissions must be verified before being used in a public product.
-
-## 5. Website information architecture — conceptual only
-
-Potential sections:
-- Home
-- Explore
-- Groundwater
-- Data and Maps
-- Research
-- Tools
-- Services
-- Professionals
-- About
-- Contact / Request an assessment
-
-Potential URL patterns, subject to later SEO and UX design:
+Potential URL patterns:
 - /groundwater/nigeria/
 - /groundwater/southwest/
 - /groundwater/southwest/ogun/
@@ -174,48 +69,44 @@ Potential URL patterns, subject to later SEO and UX design:
 - /tools/borehole-planner/
 - /research/groundwater-abeokuta/
 
-Do not create large numbers of thin location pages. A location page should be published only when it contains original, useful, properly sourced local information, meaningful service coverage or verified project evidence.
+Publish a location page only when it has original, useful, properly sourced local information, meaningful service coverage or verified project evidence.
 
-## 6. SEO and discovery direction
+## 7. SEO direction
 
-Three complementary content pillars:
+Three content pillars:
+1. **Commercial:** drilling, geophysical survey, water testing, pump repair and services in actual coverage areas.
+2. **Educational:** groundwater concepts, geology, survey methods, water quality, project preparation and maintenance.
+3. **Research/data:** regional geology, groundwater studies, maps, rainfall and terrain context with transparent source documentation.
 
-1. **Commercial intent:** borehole drilling, geophysical survey, water testing, pump repair and related services in specific service areas.
-2. **Educational intent:** groundwater concepts, geology, survey methods, water quality, project preparation and maintenance.
-3. **Research/data intent:** regional geology, available groundwater studies, maps, rainfall and terrain context, with clear source documentation.
+Plan indexing, useful titles/descriptions, crawlable content, internal links, sitemap, canonical URLs, mobile performance and accurate structured data. Avoid thin AI-generated location pages and unsupported claims.
 
-Long-term discoverability should come from genuinely useful maps, original data curation, clear explainers, source-backed research and tools. Avoid mass-produced thin AI pages and unsupported claims.
+## 8. Provisional technical direction
 
-Foundational SEO work to plan later:
-- Search engine indexing and webmaster tools.
-- Clear page titles and descriptions.
-- Crawlable content and useful internal links.
-- Sitemap and canonical URLs.
-- Fast, accessible mobile pages.
-- Structured data only where it accurately represents the page.
-- Image optimisation and map accessibility.
-- Regional pages with meaningful evidence rather than keyword repetition.
+The current direction is **Next.js + TypeScript**, with **Cloudflare as preferred initial deployment target**, subject to compatibility testing. Vercel is the fallback if material blockers arise.
 
-## 7. Product principles
+Supporting candidates:
+- Cloudflare Workers for application runtime.
+- Cloudflare D1 for early structured application/catalogue metadata.
+- Cloudflare R2 for permitted documents, reports and dataset assets.
+- MapLibre GL JS for interactive maps; Leaflet for simpler maps.
+- QGIS for desktop GIS inspection and preparation.
+- GeoJSON for small vectors, GeoPackage for GIS exchange, GeoTIFF/COG for raster, vector tiles when scale justifies them.
+- PostgreSQL + PostGIS later when spatial queries require a proper spatial database.
 
-- **Useful before impressive:** solve real customer or researcher tasks before adding visual complexity.
-- **Evidence-led:** expose data provenance and uncertainty.
-- **Accessible:** explain technical ideas in clear language.
-- **Local relevance:** begin with Nigerian places, data gaps and practical customer needs.
-- **Professional accountability:** connect users to qualified people for field decisions.
-- **Privacy-aware:** protect customer, property and precise location information.
-- **Modular growth:** new regions, data types and services should be added without changing the venture's core identity.
+Do not put heavy raster/GIS processing into ordinary web requests. Do not add paid AI before reviewed data and a real use case. See [Technology Stack and Architecture Direction](technology-architecture.md).
 
-## 8. Staged product evolution
+## 9. Product principles
 
-These are planning stages, not fixed delivery promises.
+Useful before impressive; evidence-led; accessible; locally relevant; professionally accountable; privacy-aware; and modular. Explain what a dataset can and cannot establish. A geological, soil, rainfall or terrain layer is not a guaranteed borehole-success map.
 
-1. **Foundation:** business identity, basic information, contact/enquiry path and trustworthy service coordination.
-2. **Research:** source register, regional research pages and educational content.
-3. **Explorer:** map-based access to selected, documented datasets.
-4. **Planning tools:** borehole preparation workflow and printable summaries.
-5. **Professional network:** verified provider profiles, coverage and lead management.
-6. **Knowledge assistant:** reviewed knowledge base and source-grounded question answering.
-7. **Data products:** verified project records, professional tools and possible APIs or subscriptions.
+## 10. Staged evolution
 
-The AI assistant and full platform are the long-term ambition. They should not be represented as already implemented or treated as a reason to spend money before the underlying data and user needs are understood.
+1. Foundation: identity, useful information, contact/enquiry and trustworthy service coordination.
+2. Research: source register, Nigeria research inventory, regional summaries and explainers.
+3. Explorer: maps of selected, documented datasets.
+4. Planning tools: borehole preparation workflow and printable summaries.
+5. Professional network: verified profiles, coverage and lead management.
+6. Knowledge assistant: reviewed knowledge base and source-grounded answers.
+7. Data products: verified project records, professional tools and possible APIs/subscriptions.
+
+AI and the full platform are long-term ambitions, not reasons to spend before data quality and user needs are understood.
